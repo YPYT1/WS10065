@@ -1,0 +1,23 @@
+[project]
+name = "ws10065-backend"
+version = "1.0.0"
+description = "WS10065 后端服务（uv 管理）"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "websockets>=13.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "ortools>=9.10",
+    "numpy>=1.26.0",
+    "pydantic>=2.7.0",
+    "python-multipart>=0.0.9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false

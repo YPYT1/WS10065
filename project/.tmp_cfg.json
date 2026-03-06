@@ -1,0 +1,35 @@
+{
+  "solver": {
+    "max_centers": 3,
+    "max_backlog_days": 2,
+    "force_full_truck": true,
+    "solve_time_limit": 30,
+    "optimize_until_time_limit": true,
+    "initial_inventory_days": 2,
+    "rop_days": 1
+  },
+  "cost": {
+    "use_interval_pricing": true,
+    "interval_rules": [
+      {
+        "min_distance_km": 0,
+        "max_distance_km": 500,
+        "min_quantity_ton": 0,
+        "max_quantity_ton": null,
+        "unit_cost_multiplier": 1.0,
+        "fixed_cost_multiplier": 1.0,
+        "note": "近程标准"
+      },
+      {
+        "min_distance_km": 500,
+        "max_distance_km": null,
+        "min_quantity_ton": 0,
+        "max_quantity_ton": null,
+        "unit_cost_multiplier": 0.95,
+        "fixed_cost_multiplier": 1.0,
+        "note": "远程折扣"
+      }
+    ]
+  },
+  "data_overrides": {}
+}
